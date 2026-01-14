@@ -14,6 +14,7 @@ from executor.agents.claude_code.claude_code_agent import ClaudeCodeAgent
 from executor.agents.agno.agno_agent import AgnoAgent
 from executor.agents.dify.dify_agent import DifyAgent
 from executor.agents.image_validator.image_validator_agent import ImageValidatorAgent
+from executor.agents.opencode.opencode_agent import OpencodeAgent
 
 logger = setup_logger("agent_factory")
 
@@ -33,6 +34,7 @@ class AgentFactory:
         "agno": AgnoAgent,
         "dify": DifyAgent,
         "imagevalidator": ImageValidatorAgent,
+        "opencode": OpencodeAgent,
     }
 
     @classmethod

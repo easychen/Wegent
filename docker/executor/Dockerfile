@@ -10,6 +10,9 @@ WORKDIR /app
 # Install latest Claude Code CLI (requires version >= 2.0.0 for Agent SDK compatibility)
 RUN npm install -g @anthropic-ai/claude-code@latest
 
+# Install OpenCode CLI
+RUN npm install -g opencode-ai
+
 # Install uv
 RUN curl -LsSf https://astral.sh/uv/install.sh | sh && \
     export PATH="/root/.local/bin:${PATH}" && \
@@ -47,6 +50,9 @@ WORKDIR /app
 
 # Install latest Claude Code CLI (requires version >= 2.0.0 for Agent SDK compatibility)
 RUN npm install -g @anthropic-ai/claude-code@latest
+
+# Install OpenCode CLI
+RUN npm install -g opencode-ai
 
 # Install uv in runtime stage
 RUN curl -LsSf https://astral.sh/uv/install.sh | sh && \
