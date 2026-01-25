@@ -5,72 +5,204 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wegent - 开源 AI 原生操作系统</title>
     <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Wegent 是一个开源的 AI 原生操作系统，提供对话、编码、任务触发、知识库和完全可定制的智能体功能。">
 </head>
 <body>
+
+    <!-- Header -->
     <header>
         <div class="container">
             <nav>
-                <a href="index.html" class="logo">Wegent</a>
+                <div class="logo">
+                    <span>✦</span> Wegent
+                </div>
                 <ul class="nav-links">
                     <li><a href="index.html" class="active">首页</a></li>
                     <li><a href="manual.html">使用手册</a></li>
                     <li><a href="install.html">安装说明</a></li>
-                    <li><a href="https://github.com/wecode-ai/wegent" target="_blank">GitHub</a></li>
+                    <li><a href="https://github.com/wecode-io/wegent" target="_blank">GitHub</a></li>
                 </ul>
+                <a href="install.html" class="btn btn-primary">立即开始</a>
             </nav>
         </div>
     </header>
 
-    <div class="hero">
+    <!-- Hero Section -->
+    <section class="hero">
         <div class="container">
-            <h1>Wegent</h1>
-            <p>一个开源的 AI 原生操作系统，用于定义、组织和运行智能体团队。</p>
-            <a href="install.html" class="btn">立即开始</a>
+            <h1>开源 AI 原生操作系统</h1>
+            <p class="lead">
+                完整的前后端架构，支持多人协作与 OIDC 集成。<br>
+                不仅仅是聊天，更是您的全能 AI 工作伙伴。
+            </p>
+            <div class="hero-buttons">
+                <a href="install.html" class="btn btn-primary">快速安装</a>
+                <a href="manual.html" class="btn btn-outline">查阅文档</a>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <main class="container">
-        <section>
-            <h2 style="text-align: center;">核心功能</h2>
+    <!-- Overview Grid -->
+    <section>
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 3rem;">核心能力概览</h2>
             <div class="features-grid">
                 <div class="feature-card">
-                    <span class="feature-icon">💬</span>
-                    <h3>对话模式</h3>
-                    <p>兼容 Claude, OpenAI, DeepSeek 等主流模型。支持多轮对话、附件解析、长期记忆和运行沙箱。内置追问和纠错模式，提升回答质量。</p>
+                    <div class="feature-icon">💬</div>
+                    <h3>智能对话</h3>
+                    <p>兼容多协议模型的聊天 Agent，支持多轮对话、附件解析与长期记忆。</p>
                 </div>
                 <div class="feature-card">
-                    <span class="feature-icon">💻</span>
-                    <h3>编码模式</h3>
-                    <p>云端的 Claude Code 编码引擎。支持并发执行、需求澄清、Git 集成 (GitHub/GitLab)，可直接创建 PR。</p>
+                    <div class="feature-icon">💻</div>
+                    <h3>云端编码</h3>
+                    <p>基于 Claude Code 的编码引擎，支持需求澄清、Git 集成与并行任务。</p>
                 </div>
                 <div class="feature-card">
-                    <span class="feature-icon">📡</span>
-                    <h3>关注模式</h3>
-                    <p>云端 AI 任务触发器。支持定时或事件触发 AI 任务，生成信息流，不错过任何重要信息。</p>
+                    <div class="feature-icon">📡</div>
+                    <h3>任务关注</h3>
+                    <p>智能任务触发器，支持定时与事件驱动，自动汇总是日新闻或关键信息。</p>
                 </div>
                 <div class="feature-card">
-                    <span class="feature-icon">📚</span>
-                    <h3>知识模式</h3>
-                    <p>云端 AI 文档仓库。支持上传多种格式文档，网页导入。提供 NotebookLM 模式和在线编辑功能。</p>
+                    <div class="feature-icon">📚</div>
+                    <h3>知识仓库</h3>
+                    <p>NotebookLM 模式文档库，支持多格式导入与精确引用回答。</p>
                 </div>
                 <div class="feature-card">
-                    <span class="feature-icon">🔧</span>
-                    <h3>高度定制</h3>
-                    <p>支持自定义智能体、Prompt、MCP 工具和 Skill。内置智能体创建向导，4步即可创建专属 AI 助手。</p>
-                </div>
-                <div class="feature-card">
-                    <span class="feature-icon">📦</span>
-                    <h3>预置团队</h3>
-                    <p>开箱即用的专业团队：通用 AI 助手、多语言翻译、DevOps 开发团队、Wiki 文档生成团队。</p>
+                    <div class="feature-icon">⚙️</div>
+                    <h3>深度定制</h3>
+                    <p>可视化智能体创建向导，支持团队共享与 Skill/MCP 自由扩展。</p>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
+    <!-- Detailed Feature Sections -->
+    <section style="background: var(--bg-surface);">
+        <div class="container">
+
+            <!-- 1. Chat -->
+            <div class="feature-detail">
+                <div class="feature-content">
+                    <h3>💬 极致的对话体验</h3>
+                    <p>一个完全开源的聊天 Agent，为您提供全方位的交互支持：</p>
+                    <ul class="feature-list">
+                        <li><strong>多模型兼容</strong>：支持 DeepSeek、GLM、GPT、Claude 等主流协议。</li>
+                        <li><strong>多人协作</strong>：支持 AI 群聊，模型可根据历史上下文进行回复。</li>
+                        <li><strong>强大的附件解析</strong>：发送 PDF、PPT、Doc、图片等，AI 即刻理解。</li>
+                        <li><strong>智能追问与纠错</strong>：通过启发式提问澄清思路，自动调用多模型矫正回答。</li>
+                        <li><strong>长期记忆 & 沙箱</strong>：集成 mem0 实现长期记忆，支持 E2B 协议沙箱运行代码。</li>
+                    </ul>
+                </div>
+                <div class="feature-image">
+                    <!-- Placeholder for Fig 1/2/3 -->
+                    <img src="images/cc-glm4.6.png" alt="Wegent Chat Interface" onerror="this.style.display='none'">
+                </div>
+            </div>
+
+            <!-- 2. Coding -->
+            <div class="feature-detail">
+                <div class="feature-content">
+                    <h3>💻 云端编码引擎</h3>
+                    <p>不仅仅是 Copilot，而是您的云端结对编程伙伴：</p>
+                    <ul class="feature-list">
+                        <li><strong>Claude 协议兼容</strong>：配置各种兼容 Claude 协议的强力模型。</li>
+                        <li><strong>并行任务执行</strong>：在云端同时处理多个编码任务，效率倍增。</li>
+                        <li><strong>需求澄清模式</strong>：AI 结合代码与提问梳理需求，自动生成规格文档。</li>
+                        <li><strong>Git 深度集成</strong>：直接对接 GitHub/GitLab，从克隆到 PR 一气呵成。</li>
+                    </ul>
+                </div>
+                <div class="feature-image">
+                    <!-- Placeholder for Fig 4/5 -->
+                    <img src="images/cc-team.png" alt="Coding Engine Interface" onerror="this.style.display='none'">
+                </div>
+            </div>
+
+            <!-- 3. Focus -->
+            <div class="feature-detail">
+                <div class="feature-content">
+                    <h3>📡 AI 任务触发器</h3>
+                    <p>让 AI 主动为您服务，而不是等待指令：</p>
+                    <ul class="feature-list">
+                        <li><strong>全能力调用</strong>：自动任务可使用对话和编码的全部能力。</li>
+                        <li><strong>定时与事件驱动</strong>：设定“每天9点汇总新闻”或基于特定事件触发。</li>
+                        <li><strong>智能过滤</strong>：支持复杂条件判断，例如“只有明天下雨才通知我”。</li>
+                        <li><strong>信息流展示</strong>：集中展示所有自动任务生成的高价值信息。</li>
+                    </ul>
+                </div>
+                <div class="feature-image">
+                    <!-- Placeholder for Fig 6/7 -->
+                    <img src="images/network.png" alt="Task Triggers" style="max-width: 60%;" onerror="this.style.display='none'">
+                </div>
+            </div>
+
+            <!-- 4. Knowledge -->
+            <div class="feature-detail">
+                <div class="feature-content">
+                    <h3>📚 云端知识仓库</h3>
+                    <p>构建您的个人或团队知识大脑：</p>
+                    <ul class="feature-list">
+                        <li><strong>多格式支持</strong>：上传 TXT, DOC, PPT, XLS 等文档，或导入网页和多维表。</li>
+                        <li><strong>NotebookLM 模式</strong>：在笔记本中选择特定文档进行深度提问与研讨。</li>
+                        <li><strong>在线编辑</strong>：直接在笔记本模式下编辑和优化文本内容。</li>
+                        <li><strong>精准引用</strong>：单聊或群聊中，AI 可实时引用知识库内容进行回答。</li>
+                    </ul>
+                </div>
+                <div class="feature-image">
+                    <!-- Placeholder for Fig 8 -->
+                    <img src="images/sequential.png" alt="Knowledge Base" onerror="this.style.display='none'">
+                </div>
+            </div>
+
+            <!-- 5. Customization -->
+            <div class="feature-detail">
+                <div class="feature-content">
+                    <h3>⚙️ 全面定制化</h3>
+                    <p>打造完全属于您的 AI 操作系统：</p>
+                    <ul class="feature-list">
+                        <li><strong>可视化创建</strong>：在网页中轻松创建自定义智能体，配置 Prompt、MCP 和 Skill。</li>
+                        <li><strong>智能向导</strong>：只需描述需求，向导自动生成和微调最佳提示词。</li>
+                        <li><strong>团队共享</strong>：创建并加入组，共享智能体、模型和技能，实现团队协作。</li>
+                    </ul>
+                </div>
+                <div class="feature-image">
+                    <!-- Placeholder for Fig 9 -->
+                    <img src="images/router.png" alt="Customization Wizard" onerror="this.style.display='none'">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2024 WeCode-AI Team. Powered by Wegent.</p>
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Wegent</h4>
+                    <p>开源 AI 原生操作系统，赋能开发者与团队。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>产品</h4>
+                    <ul>
+                        <li><a href="#chat">对话</a></li>
+                        <li><a href="#coding">编码</a></li>
+                        <li><a href="#knowledge">知识库</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>资源</h4>
+                    <ul>
+                        <li><a href="manual.html">使用手册</a></li>
+                        <li><a href="install.html">安装说明</a></li>
+                        <li><a href="https://github.com/wecode-io/wegent" target="_blank">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 Wegent Project. Released under Open Source License.
+            </div>
         </div>
     </footer>
+
 </body>
 </html>
