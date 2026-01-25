@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wegent 安装说明</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <span>✦</span> Wegent
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="manual.html">使用手册</a></li>
+                    <li><a href="install.html" class="active">安装说明</a></li>
+                    <li><a href="https://github.com/wecode-io/wegent" target="_blank">GitHub</a></li>
+                </ul>
+                <a href="install.html" class="btn btn-primary">立即开始</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container docs-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>安装指南</h3>
+            <ul>
+                <li><a href="#prereq">环境要求</a></li>
+                <li><a href="#docker">Docker 部署</a></li>
+                <li><a href="#k8s">Kubernetes 部署</a></li>
+                <li><a href="#config">配置说明</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="docs-content">
+            <h1 id="intro">安装 Wegent</h1>
+            <p>Wegent 提供了灵活的部署方式，支持 Docker Compose 快速启动和 Kubernetes 生产环境部署。</p>
+
+            <h2 id="prereq">环境要求</h2>
+            <ul>
+                <li><strong>操作系统</strong>: Linux, macOS, 或 Windows (WSL2)</li>
+                <li><strong>Docker</strong>: 20.10.0+</li>
+                <li><strong>Docker Compose</strong>: 2.0.0+</li>
+                <li><strong>内存</strong>: 建议 8GB+ (取决于运行的模型数量)</li>
+            </ul>
+
+            <h2 id="docker">Docker 快速部署</h2>
+            <p>这是最简单的上手方式，适合个人使用或测试。</p>
+
+            <div class="step">
+                <h3>1. 克隆仓库</h3>
+                <pre><code>git clone https://github.com/wecode-io/wegent.git
+cd wegent</code></pre>
+            </div>
+
+            <div class="step">
+                <h3>2. 配置环境变量</h3>
+                <p>复制示例配置文件并进行修改：</p>
+                <pre><code>cp .env.example .env</code></pre>
+                <p>在 <code>.env</code> 文件中，您可以配置：</p>
+                <ul>
+                    <li><strong>LLM API Keys</strong>: OpenAI, Anthropic, DeepSeek 等</li>
+                    <li><strong>OIDC 配置</strong>: 登录认证相关参数</li>
+                    <li><strong>数据库密码</strong>: PostgreSQL/Redis 密码</li>
+                </ul>
+            </div>
+
+            <div class="step">
+                <h3>3. 启动服务</h3>
+                <pre><code>docker-compose up -d</code></pre>
+                <p>启动完成后，访问 <code>http://localhost:3000</code> 即可进入系统。</p>
+            </div>
+
+            <h2 id="k8s">Kubernetes 部署</h2>
+            <p>对于生产环境，我们推荐使用 Helm Chart 进行部署。</p>
+            <pre><code>helm repo add wegent https://charts.wecode.io
+helm install my-wegent wegent/wegent -f values.yaml</code></pre>
+            <p>详细的 Helm 配置参数请参考 GitHub 仓库中的 <a href="#">Charts 文档</a>。</p>
+
+            <h2 id="config">配置 OIDC 登录</h2>
+            <p>Wegent 支持标准的 OIDC 协议。以下是一个配置示例（以 GitHub 为例）：</p>
+            <pre><code># .env 文件
+AUTH_PROVIDER=github
+AUTH_CLIENT_ID=your_github_client_id
+AUTH_CLIENT_SECRET=your_github_client_secret
+AUTH_CALLBACK_URL=http://localhost:3000/api/auth/callback/github</code></pre>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                &copy; 2024 Wegent Project. Released under Open Source License.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
