@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>使用手册 - Wegent</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Wegent</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="manual.html" class="active">使用手册</a></li>
+                    <li><a href="install.html">安装说明</a></li>
+                    <li><a href="https://github.com/wecode-ai/wegent" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>使用手册</h1>
+        <p class="intro">欢迎查阅 Wegent 使用手册。本指南将帮助您快速掌握系统的核心功能。</p>
+
+        <div class="manual-section">
+            <h2>🧠 核心概念</h2>
+            <p>在使用 Wegent 之前，了解以下三个概念有助于您更好地配置系统：</p>
+            <ul>
+                <li><strong>Ghost (灵魂):</strong> 定义了 AI 的人设、提示词 (Prompt) 和基本行为逻辑。</li>
+                <li><strong>Model (模型):</strong> AI 的大脑，如 GPT-4, Claude 3.5 Sonnet 等。</li>
+                <li><strong>Bot (实体):</strong> 是 Ghost + Model + Shell (执行环境) 的结合体，是一个可以实际工作的 AI 代理。</li>
+                <li><strong>Team (团队):</strong> 多个 Bot 的组合，它们通过特定的协作模式（如顺序执行、并行执行）共同完成复杂任务。</li>
+            </ul>
+        </div>
+
+        <div class="manual-section">
+            <h2>💬 对话模式 (Chat Mode)</h2>
+            <p>这是最常用的功能，类似于 ChatGPT 或 Claude 的界面。</p>
+            <h3>功能亮点：</h3>
+            <ul>
+                <li><strong>多模型切换：</strong> 您可以在对话框上方随时切换不同的 AI 模型。</li>
+                <li><strong>文件助手：</strong> 点击输入框旁边的附件图标，上传 PDF、Word、TXT 或图片，AI 会自动阅读并基于文件回答问题。</li>
+                <li><strong>多人/多Bot群聊：</strong> 创建一个群组，邀请多个 AI Bot 加入。通过 @Bot名称 可以指定某个 AI 回答，它们甚至可以互相聊天！</li>
+                <li><strong>追问模式：</strong> 当 AI 觉得您的指令不够清晰时，会主动向您提问，直到明确需求。</li>
+            </ul>
+        </div>
+
+        <div class="manual-section">
+            <h2>💻 编码模式 (Code Mode)</h2>
+            <p>专为开发者设计的云端编程助手。</p>
+            <h3>如何使用：</h3>
+            <ol>
+                <li>进入“编码模式”。</li>
+                <li>配置您的 Git 仓库地址（支持 GitHub/GitLab）。</li>
+                <li>用自然语言描述您的需求（例如：“帮我修复登录页面的 bug”）。</li>
+                <li>AI 会自动分析代码、提出修改方案，甚至直接提交 Pull Request (PR)。</li>
+            </ol>
+        </div>
+
+        <div class="manual-section">
+            <h2>🔧 创建自定义智能体</h2>
+            <p>Wegent 提供了简单易用的“智能体创建向导”：</p>
+            <ol>
+                <li>点击“创建智能体”按钮。</li>
+                <li><strong>描述需求：</strong> 用一句话告诉向导您想要什么样的 AI（例如：“我需要一个擅长写科幻小说的助手”）。</li>
+                <li><strong>AI 追问：</strong> 向导会问您一些细节问题（如：“小说是什么风格？面向什么读者？”）。</li>
+                <li><strong>生成与微调：</strong> AI 自动生成提示词和配置，您可以进行手动微调。</li>
+                <li><strong>完成：</strong> 点击保存，您的专属 AI 助手就诞生了！</li>
+            </ol>
+        </div>
+
+        <div class="manual-section">
+            <h2>📚 更多资源</h2>
+            <p>想了解更多高级功能？请查看我们的 <a href="https://github.com/wecode-ai/wegent/tree/main/docs/zh" target="_blank">完整技术文档</a>。</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 WeCode-AI Team. Powered by Wegent.</p>
+        </div>
+    </footer>
+</body>
+</html>

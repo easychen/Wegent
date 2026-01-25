@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>安装说明 - Wegent</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Wegent</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="manual.html">使用手册</a></li>
+                    <li><a href="install.html" class="active">安装说明</a></li>
+                    <li><a href="https://github.com/wecode-ai/wegent" target="_blank">GitHub</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>安装说明</h1>
+        <p class="intro">Wegent 旨在让普通用户也能轻松部署强大的 AI 操作系统。以下指南适用于非寄宿（自托管）用户。</p>
+
+        <div class="step">
+            <h3><span class="step-number">1</span>环境准备</h3>
+            <p>在开始之前，请确保您的计算机上安装了以下软件：</p>
+            <ul>
+                <li><strong>Docker</strong> (推荐最新版本)</li>
+                <li><strong>Docker Compose</strong></li>
+            </ul>
+            <p>如果您使用的是 MacOS 或 Windows，推荐安装 <a href="https://www.docker.com/products/docker-desktop/" target="_blank">Docker Desktop</a>。</p>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">2</span>一键安装</h3>
+            <p>打开终端 (Terminal)，复制并运行以下命令：</p>
+            <pre><code>curl -fsSL https://raw.githubusercontent.com/wecode-ai/Wegent/main/install.sh | bash</code></pre>
+            <p>脚本将自动拉取所需的镜像并启动服务。</p>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">3</span>启动应用</h3>
+            <p>安装完成后，打开浏览器访问：</p>
+            <pre><code>http://localhost:3000</code></pre>
+            <p>现在您可以开始使用 Wegent 了！</p>
+        </div>
+
+        <div class="step">
+            <h3><span class="step-number">4</span>高级选项：启用 RAG (知识库)</h3>
+            <p>如果您需要使用知识库功能（RAG），请在安装目录下运行以下命令启动相关服务：</p>
+            <pre><code>docker compose --profile rag up -d</code></pre>
+        </div>
+
+        <div class="manual-section">
+            <h2>常见问题</h2>
+            <ul>
+                <li><strong>端口冲突：</strong> 请确保 3000 端口未被占用。如果被占用，请修改 <code>docker-compose.yml</code> 中的端口映射。</li>
+                <li><strong>Docker 未运行：</strong> 请确保 Docker Desktop 或 Docker 服务已启动。</li>
+            </ul>
+            <p>遇到问题？欢迎在 <a href="https://github.com/wecode-ai/wegent/issues" target="_blank">GitHub Issues</a> 中反馈。</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 WeCode-AI Team. Powered by Wegent.</p>
+        </div>
+    </footer>
+</body>
+</html>
